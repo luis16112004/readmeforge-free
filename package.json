@@ -1,0 +1,27 @@
+{
+  "name": "readmeforge-free",
+  "version": "0.1.0",
+  "description": "Generate clean README files for developer projects.",
+  "type": "module",
+  "bin": {
+    "readmeforge": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "demo": "node ./src/cli.js . --out README.generated.md --template basic --lang es",
+    "test": "node ./src/cli.js . --out README.generated.md --template basic"
+  },
+  "keywords": [
+    "readme",
+    "generator",
+    "cli",
+    "github",
+    "documentation",
+    "laravel"
+  ],
+  "author": "Luis David Casillas Gutierrez",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

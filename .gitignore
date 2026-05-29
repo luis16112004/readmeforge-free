@@ -1,0 +1,5 @@
+node_modules/
+README.generated.md
+README.pro.generated.md
+README.minimal.generated.md
+.env
